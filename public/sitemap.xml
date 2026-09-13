@@ -7,13 +7,6 @@
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
   </url>
-  <url>
-    <loc>https://www.bilgenpaslanmaz.com/index.html</loc>
-    <lastmod>2026-09-10</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>1.0</priority>
-  </url>
-
   <!-- ÜRÜN KATALOĞU (Zeytinyağı tankları ana odak) -->
   <url>
     <loc>https://www.bilgenpaslanmaz.com/products.html</loc>

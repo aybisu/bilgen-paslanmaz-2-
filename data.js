@@ -153,7 +153,7 @@ export const products = [
         category: 'zeytinyagi',
         name: '580 Litre Zeytinyağı Tankı',
         titleTag: '580 Litre 304 Kalite Paslanmaz Krom Zeytinyağı Depolama Tankı',
-        description: 'Profesyonel üreticiler için <strong>580 litre kapasiteli 304 kalite paslanmaz krom zeytinyağı tankı</strong>. <br><br>✅ <strong>304 Kalite Krom:</strong> Yüksek hijyen standartı.<br>✅ <strong>Konik Taban:</strong> Posa temizliği ve tam tahliye.<br>✅ <strong>Posa Tahliye Vanası:</strong> Zahmetsiz boşaltım.<br>✅ <strong>Ayaklı Model:</strong> Güvenli ve dengeli.<br>✅ <strong>Çift Vanalı:</strong> Büyük hacimli saklama deposu.',
+        description: 'Profesyonel üreticiler için <strong>580 litre kapasiteli 304 kalite paslanmaz krom zeytinyağı tankı</strong>. <br><br>✅ <strong>304 Kalite Krom:</strong> Yüksek hijyen standardı.<br>✅ <strong>Posa Tahliye Vanası:</strong> Zahmetsiz boşaltım.<br>✅ <strong>Ayaklı Model:</strong> Güvenli ve dengeli.<br>✅ <strong>Çift Vanalı:</strong> Büyük hacimli saklama deposu.',
         capacity: '580 Litre',
         capacities: ['580 Litre'],
         type: 'Dikey',
@@ -173,8 +173,8 @@ export const products = [
         id: '750l',
         category: 'zeytinyagi',
         name: '750 Litre Zeytinyağı Tankı',
-        titleTag: '750 Litre Konik Tabanlı 304 Kalite Paslanmaz Krom Zeytinyağı Tankı',
-        description: 'Büyük ölçekli üretim ve depolama için <strong>750 litre kapasiteli konik tabanlı 304 kalite paslanmaz krom zeytinyağı tankı</strong>. <br><br>✅ <strong>304 Kalite Krom:</strong> Gıda güvenliğine tam uyum.<br>✅ <strong>Konik Taban:</strong> Posa tortu bırakmaz.<br>✅ <strong>Posa Tahliye Vanası:</strong> Endüstriyel boşaltım.<br>✅ <strong>Ayaklı Model:</strong> Ağırlığa dayanıklı güçlü yapı.<br>✅ <strong>Çift Vanalı:</strong> Profesyonel saklama deposu.',
+        titleTag: '750 Litre 304 Kalite Paslanmaz Krom Zeytinyağı Tankı',
+        description: 'Büyük ölçekli üretim ve depolama için <strong>750 litre kapasiteli 304 kalite paslanmaz krom zeytinyağı tankı</strong>. <br><br>✅ <strong>304 Kalite Krom:</strong> Gıda güvenliğine tam uyum.<br>✅ <strong>Posa Tahliye Vanası:</strong> Endüstriyel boşaltım.<br>✅ <strong>Ayaklı Model:</strong> Ağırlığa dayanıklı güçlü yapı.<br>✅ <strong>Çift Vanalı:</strong> Profesyonel saklama deposu.',
         capacity: '750 Litre',
         capacities: ['750 Litre'],
         type: 'Dikey',
@@ -186,7 +186,6 @@ export const products = [
         images: [
             'images/products/580L/580-litre-paslanmaz.png',
             'images/products/460L/460litre.png',
-            'images/koniktaban-paslanmaz.png'
         ]
     },
     {
@@ -194,7 +193,7 @@ export const products = [
         category: 'zeytinyagi',
         name: '1 Ton Zeytinyağı Tankı',
         titleTag: '1 Ton 1000 Litre 304 Kalite Paslanmaz Krom Zeytinyağı Depolama Tankı',
-        description: 'Endüstriyel ve fabrika kullanımı için <strong>1 ton (1000 litre) kapasiteli 304 kalite paslanmaz krom zeytinyağı tankı</strong>. <br><br>✅ <strong>304 Kalite Krom:</strong> Maksimum hijyen ve dayanıklılık.<br>✅ <strong>Konik Taban:</strong> Büyük hacimde dahi tortusuz saklama.<br>✅ <strong>Posa Tahliye Vanası:</strong> Endüstriyel tahliye sistemi.<br>✅ <strong>Ayaklı / Güçlendirilmiş:</strong> Tonlarca ağırlığa dayanıklı.<br>✅ <strong>Çift Vanalı:</strong> Fabrika ölçeğinde depolama çözümü.',
+        description: 'Endüstriyel ve fabrika kullanımı için <strong>1 ton (1000 litre) kapasiteli 304 kalite paslanmaz krom zeytinyağı tankı</strong>. <br><br>✅ <strong>304 Kalite Krom:</strong> Maksimum hijyen ve dayanıklılık.<br>✅ <strong>Posa Tahliye Vanası:</strong> Endüstriyel tahliye sistemi.<br>✅ <strong>Ayaklı / Güçlendirilmiş:</strong> Tonlarca ağırlığa dayanıklı.<br>✅ <strong>Çift Vanalı:</strong> Fabrika ölçeğinde depolama çözümü.',
         capacity: '1000 Litre (1 Ton)',
         capacities: ['1000 Litre', '1 Ton'],
         type: 'Dikey',

@@ -43,6 +43,7 @@ const injectProductJsonLd = (product) => {
     script.textContent = JSON.stringify({
         '@context': 'https://schema.org',
         '@type': 'Product',
+        '@id': new URL(`product-detail.html?id=${product.id}#product`, window.location.href).href,
         name: product.name,
         description: getPlainDescription(product),
         sku: product.id,
@@ -56,9 +57,23 @@ const injectProductJsonLd = (product) => {
         manufacturer: {
             '@type': 'Organization',
             name: 'Bilgen Paslanmaz'
-        }
+        },
+        url: new URL(`product-detail.html?id=${product.id}`, window.location.href).href
     });
     document.head.appendChild(script);
+
+    const breadcrumbScript = document.createElement('script');
+    breadcrumbScript.type = 'application/ld+json';
+    breadcrumbScript.textContent = JSON.stringify({
+        '@context': 'https://schema.org',
+        '@type': 'BreadcrumbList',
+        itemListElement: [
+            { '@type': 'ListItem', position: 1, name: 'Anasayfa', item: new URL('index.html', window.location.href).href },
+            { '@type': 'ListItem', position: 2, name: 'Ürünler', item: new URL('products.html', window.location.href).href },
+            { '@type': 'ListItem', position: 3, name: product.name }
+        ]
+    });
+    document.head.appendChild(breadcrumbScript);
 };
 
 document.addEventListener('DOMContentLoaded', () => {
@@ -69,6 +84,8 @@ document.addEventListener('DOMContentLoaded', () => {
     const product = products.find(p => p.id === productId);
 
     if (!product) {
+        const robots = document.head.querySelector('meta[name="robots"]');
+        if (robots) robots.content = 'noindex, follow';
         container.innerHTML = `
             <div style="text-align:center; padding:80px 20px;">
                 <h2>Ürün bulunamadı.</h2>
@@ -124,7 +141,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
                 <div class="pd-highlights">
                     <span class="f">304 Kalite Krom</span>
-                    <span class="f">Konik Taban</span>
+                    ${['580l', '750l', '1ton'].includes(product.id) ? '' : '<span class="f">Konik Taban</span>'}
                     <span class="f">Posa Tahliye Vanası</span>
                     <span class="f">2 Yıl Garanti</span>
                 </div>
