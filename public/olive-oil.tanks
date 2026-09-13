@@ -1,0 +1,12 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="refresh" content="0; url=products.html">
+    <title>Redirecting...</title>
+    <script>window.location.href = "products.html"</script>
+</head>
+<body>
+    <p>Page moved. <a href="products.html">Click here</a> to go to the products page.</p>
+</body>
+</html>
