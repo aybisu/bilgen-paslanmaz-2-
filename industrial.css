@@ -1179,12 +1179,36 @@ p { color: var(--text-muted); margin-bottom: var(--s-4); }
 .promo-strip {
     background: linear-gradient(90deg, var(--accent), var(--accent-dark));
     color: #fff;
-    text-align: center;
+    overflow: hidden;
     padding: var(--s-3) 0;
     font-size: 0.9rem;
     font-weight: 600;
 }
+.promo-track {
+    display: flex;
+    width: max-content;
+    animation: promo-marquee 30s linear infinite;
+}
+.promo-content {
+    display: flex;
+    align-items: center;
+    gap: 28px;
+    padding-right: 28px;
+    white-space: nowrap;
+}
+.promo-content span::before {
+    content: '·';
+    margin-right: 28px;
+    color: rgba(255,255,255,0.7);
+}
 .promo-strip strong { font-weight: 800; }
+@keyframes promo-marquee {
+    from { transform: translateX(0); }
+    to { transform: translateX(-50%); }
+}
+@media (prefers-reduced-motion: reduce) {
+    .promo-track { animation: none; }
+}
 
 /* Dinamik filtre çubuğu */
 .filter-bar {

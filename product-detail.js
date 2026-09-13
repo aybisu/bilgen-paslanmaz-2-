@@ -141,8 +141,9 @@ document.addEventListener('DOMContentLoaded', () => {
 
                 <div class="pd-highlights">
                     <span class="f">304 Kalite Krom</span>
-                    ${['580l', '750l', '1ton'].includes(product.id) ? '' : '<span class="f">Konik Taban</span>'}
-                    <span class="f">Posa Tahliye Vanası</span>
+                        ${['25l', '580l', '750l', '1ton', 'yag-tasima', 'standli-set'].includes(product.id) ? '' : '<span class="f">Konik Taban</span>'}
+                        ${['25l', 'yag-tasima', 'standli-set'].includes(product.id) ? '' : '<span class="f">Posa Tahliye Vanası</span>'}
+                    ${product.id === 'standli-set' ? '<span class="f">Düz Taban</span><span class="f">Krom Musluklar</span>' : ''}
                     <span class="f">2 Yıl Garanti</span>
                 </div>
 
@@ -169,7 +170,7 @@ document.addEventListener('DOMContentLoaded', () => {
                     <tr><td>Ayak Yüksekliği</td><td>${product.standHeight || '-'}</td></tr>
                     <tr><td>Tip</td><td>${product.type || '-'}</td></tr>
                     <tr><td>Kaynak</td><td>Argon (TIG)</td></tr>
-                    <tr><td>Vana</td><td>Krom Musluk + Posa Tahliye Vanası</td></tr>
+                    <tr><td>Vana</td><td>${product.id === 'standli-set' ? 'Krom Musluklar' : ['25l', 'yag-tasima'].includes(product.id) ? '-' : 'Krom Musluk + Posa Tahliye Vanası'}</td></tr>
                 </table>
             </div>
             <div class="info-box">

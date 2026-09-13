@@ -17,14 +17,14 @@ export const productCategories = [
 export const products = [
     // ============================================================
     // ZEYTİNYAĞI TANKLARI (ANA ODAK - 304 KALİTE PASLANMAZ KROM)
-    // Konik tabanlı, posa tahliye vanalı, ayaklı.
+    // Düz tabanlı, ayaklı.
     // ============================================================
     {
         id: '25l',
         category: 'zeytinyagi',
-        name: '25 Litre Ev Tipi Zeytinyağı Tankı',
-        titleTag: '25 Litre 304 Kalite Paslanmaz Krom Zeytinyağı Tankı Fiyatı',
-        description: 'Ev tipi ve tezgah üstü kullanım için ideal <strong>25 litre kapasiteli 304 kalite paslanmaz krom zeytinyağı tankı</strong>. <br><br>✅ <strong>Tamamı 304 Kalite:</strong> Gıda uyumlu paslanmaz krom çelikten imal edilmiştir, yağınıza koku ve tat vermez.<br>✅ <strong>Konik Taban:</strong> Posa ve tortu tabanda birikmez, kolay temizlenir.<br>✅ <strong>Ayaklı Model:</strong> Ayaklar sayesinde zeminden yüksekte, hijyenik kullanım sağlar.<br>✅ <strong>Posa Tahliye Vanası:</strong> Dipteki tortuyu zahmetsizce boşaltırsınız.<br>✅ <strong>Çift Vanalı Kullanım:</strong> Hem üst dolum hem alt tahliye için uygundur.<br>ℹ️ <em>Kompakt tasarımı ile mutfağınıza değer katar.</em>',
+        name: '25 Litre Düz Tabanlı Ev Tipi Zeytinyağı Tankı',
+        titleTag: '25 Litre Düz Tabanlı 304 Kalite Paslanmaz Zeytinyağı Tankı Fiyatı',
+        description: 'Ev tipi ve tezgah üstü kullanım için ideal <strong>25 litre kapasiteli 304 kalite paslanmaz krom zeytinyağı tankı</strong>. <br><br>✅ <strong>Tamamı 304 Kalite:</strong> Gıda uyumlu paslanmaz krom çelikten imal edilmiştir, yağınıza koku ve tat vermez.<br>✅ <strong>Düz Taban:</strong> Tezgah üstü kullanım için dengeli yapı.<br>✅ <strong>Ayaklı Model:</strong> Ayaklar sayesinde zeminden yüksekte, hijyenik kullanım sağlar.<br>ℹ️ <em>Kompakt tasarımı ile mutfağınıza değer katar.</em>',
         capacity: '25 Litre',
         capacities: ['25 Litre'],
         type: 'Düz Taban / Ayaklı',
@@ -32,7 +32,7 @@ export const products = [
         diameter: '30 cm',
         bodyHeight: '50 cm',
         standHeight: '-',
-        features: ['Düz Taban', 'Posa Tahliye Vanası', 'Ayaklı Model', '304 Kalite Krom Çelik'],
+        features: ['Düz Taban', 'Ayaklı Model', '304 Kalite Krom Çelik'],
         images: [
             'images/products/25L/25litre.png',
             'images/products/25L/oliveoil-dispenser-25lt.png',
@@ -42,8 +42,8 @@ export const products = [
     {
         id: '50l',
         category: 'zeytinyagi',
-        name: '50 Litre Ev Tipi Zeytinyağı Tankı',
-        titleTag: '50 Litre Konik Tabanlı 304 Kalite Paslanmaz Krom Zeytinyağı Tankı',
+        name: '50 Litre Konik Tabanlı Zeytinyağı Tankı',
+        titleTag: '50 Litre Konik Tabanlı 304 Kalite Paslanmaz Zeytinyağı Tankı Fiyatı',
         description: 'Ev ve küçük işletmeler için <strong>50 litre kapasiteli konik tabanlı paslanmaz krom zeytinyağı tankı</strong>. <br><br>✅ <strong>304 Kalite Krom:</strong> Tamamı paslanmaz krom çelikten imal, zeytinyağınızı ışık ve ısıdan korur.<br>✅ <strong>Konik Taban:</strong> Posa ve tortu birikmez, temizlik kolaydır.<br>✅ <strong>Posa Tahliye Vanası:</strong> Dipteki posayı pratikçe alabilirsiniz.<br>✅ <strong>Ayaklı Model:</strong> Hijyenik ve dengeli kullanım.<br>✅ <strong>Çift Vanalı:</strong> Uzun ömürlü saklama ve depolama için ideal.',
         capacity: '50 Litre',
         capacities: ['50 Litre'],
@@ -62,8 +62,8 @@ export const products = [
     {
         id: '100l',
         category: 'zeytinyagi',
-        name: '100 Litre Zeytinyağı Tankı',
-        titleTag: '100 Litre Konik Tabanlı 304 Kalite Paslanmaz Krom Zeytinyağı Tankı',
+        name: '100 Litre Konik Tabanlı Zeytinyağı Tankı',
+        titleTag: '100 Litre Konik Tabanlı 304 Kalite Paslanmaz Zeytinyağı Tankı Fiyatı',
         description: 'Aileler ve butik üreticiler için <strong>100 litre kapasiteli konik tabanlı paslanmaz krom zeytinyağı tankı</strong>. <br><br>✅ <strong>304 Kalite Krom:</strong> Gıda güvenliğine uygun, koku ve tat bırakmayan malzeme.<br>✅ <strong>Konik Taban:</strong> Posa tahliye vanası ile tortu tabanda birikmez.<br>✅ <strong>Ayaklı Model:</strong> Dengeli ve hijyenik yapı.<br>✅ <strong>Posa Tahliye Vanası:</strong> Kolay boşaltım ve temizlik.<br>✅ <strong>Çift Vanalı:</strong> Depolama ve saklama için tam donanımlı.',
         capacity: '100 Litre',
         capacities: ['100 Litre'],
@@ -84,8 +84,8 @@ export const products = [
     {
         id: '200l',
         category: 'zeytinyagi',
-        name: '200 Litre Zeytinyağı Tankı',
-        titleTag: '200 Litre Konik Tabanlı 304 Kalite Paslanmaz Krom Zeytinyağı Tankı',
+        name: '200 Litre Konik Tabanlı Zeytinyağı Tankı',
+        titleTag: '200 Litre Konik Tabanlı 304 Kalite Paslanmaz Zeytinyağı Tankı Fiyatı',
         description: 'Küçük ölçekli üreticiler için <strong>200 litre kapasiteli konik tabanlı paslanmaz krom zeytinyağı tankı</strong>. <br><br>✅ <strong>304 Kalite Krom:</strong> Asidik zeytinyağına karşı tam direnç.<br>✅ <strong>Konik Taban:</strong> Posa ve tortu birikmez, tam boşaltım sağlar.<br>✅ <strong>Posa Tahliye Vanası:</strong> Dip temizliği zahmetsiz.<br>✅ <strong>Ayaklı Model:</strong> Güçlü ve dengeli.<br>✅ <strong>Çift Vanalı:</strong> Profesyonel saklama deposu.',
         capacity: '200 Litre',
         capacities: ['200 Litre'],
@@ -106,8 +106,8 @@ export const products = [
     {
         id: '300l',
         category: 'zeytinyagi',
-        name: '300 Litre Zeytinyağı Tankı',
-        titleTag: '300 Litre Konik Tabanlı 304 Kalite Paslanmaz Krom Zeytinyağı Tankı',
+        name: '300 Litre Konik Tabanlı Zeytinyağı Tankı',
+        titleTag: '300 Litre Konik Tabanlı 304 Kalite Paslanmaz Zeytinyağı Tankı Fiyatı',
         description: 'Orta ölçekli üretim için <strong>300 litre kapasiteli konik tabanlı paslanmaz krom zeytinyağı tankı</strong>. <br><br>✅ <strong>304 Kalite Krom:</strong> Yüksek hijyen ve uzun ömür.<br>✅ <strong>Konik Taban:</strong> Tortusuz, tam boşaltım.<br>✅ <strong>Posa Tahliye Vanası:</strong> Dip posayı kolayca alın.<br>✅ <strong>Ayaklı Model:</strong> Profesyonel ve dengeli.<br>✅ <strong>Çift Vanalı:</strong> Endüstriyel saklama standardı.',
         capacity: '300 Litre',
         capacities: ['300 Litre'],
@@ -129,8 +129,8 @@ export const products = [
     {
         id: '460l',
         category: 'zeytinyagi',
-        name: '460 Litre Zeytinyağı Tankı',
-        titleTag: '460 Litre Konik Tabanlı 304 Kalite Paslanmaz Krom Zeytinyağı Tankı',
+        name: '460 Litre Konik Tabanlı Zeytinyağı Tankı',
+        titleTag: '460 Litre Konik Tabanlı 304 Kalite Paslanmaz Zeytinyağı Tankı Fiyatı',
         description: 'Yüksek kapasiteli profesyonel depolama için <strong>460 litre konik tabanlı paslanmaz krom zeytinyağı tankı</strong>. <br><br>✅ <strong>304 Kalite Krom:</strong> Zeytinyağının asidite oranını korur.<br>✅ <strong>Konik Taban:</strong> Tortu birikmez, kolay temizlik.<br>✅ <strong>Posa Tahliye Vanası:</strong> Sezon sonu tam boşaltım.<br>✅ <strong>Ayaklı Model:</strong> Endüstriyel güç ve denge.<br>✅ <strong>Çift Vanalı:</strong> Büyük ölçekli saklama deposu.',
         capacity: '460 Litre',
         capacities: ['460 Litre'],
@@ -151,8 +151,8 @@ export const products = [
     {
         id: '580l',
         category: 'zeytinyagi',
-        name: '580 Litre Zeytinyağı Tankı',
-        titleTag: '580 Litre 304 Kalite Paslanmaz Krom Zeytinyağı Depolama Tankı',
+        name: '580 Litre Paslanmaz Zeytinyağı Depolama Tankı',
+        titleTag: '580 Litre 304 Kalite Paslanmaz Zeytinyağı Depolama Tankı Fiyatı',
         description: 'Profesyonel üreticiler için <strong>580 litre kapasiteli 304 kalite paslanmaz krom zeytinyağı tankı</strong>. <br><br>✅ <strong>304 Kalite Krom:</strong> Yüksek hijyen standardı.<br>✅ <strong>Posa Tahliye Vanası:</strong> Zahmetsiz boşaltım.<br>✅ <strong>Ayaklı Model:</strong> Güvenli ve dengeli.<br>✅ <strong>Çift Vanalı:</strong> Büyük hacimli saklama deposu.',
         capacity: '580 Litre',
         capacities: ['580 Litre'],
@@ -172,8 +172,8 @@ export const products = [
     {
         id: '750l',
         category: 'zeytinyagi',
-        name: '750 Litre Zeytinyağı Tankı',
-        titleTag: '750 Litre 304 Kalite Paslanmaz Krom Zeytinyağı Tankı',
+        name: '750 Litre Paslanmaz Zeytinyağı Depolama Tankı',
+        titleTag: '750 Litre 304 Kalite Paslanmaz Zeytinyağı Depolama Tankı Fiyatı',
         description: 'Büyük ölçekli üretim ve depolama için <strong>750 litre kapasiteli 304 kalite paslanmaz krom zeytinyağı tankı</strong>. <br><br>✅ <strong>304 Kalite Krom:</strong> Gıda güvenliğine tam uyum.<br>✅ <strong>Posa Tahliye Vanası:</strong> Endüstriyel boşaltım.<br>✅ <strong>Ayaklı Model:</strong> Ağırlığa dayanıklı güçlü yapı.<br>✅ <strong>Çift Vanalı:</strong> Profesyonel saklama deposu.',
         capacity: '750 Litre',
         capacities: ['750 Litre'],
@@ -191,8 +191,8 @@ export const products = [
     {
         id: '1ton',
         category: 'zeytinyagi',
-        name: '1 Ton Zeytinyağı Tankı',
-        titleTag: '1 Ton 1000 Litre 304 Kalite Paslanmaz Krom Zeytinyağı Depolama Tankı',
+        name: '1000 Litre 1 Ton Paslanmaz Zeytinyağı Depolama Tankı',
+        titleTag: '1000 Litre 1 Ton 304 Kalite Paslanmaz Zeytinyağı Depolama Tankı Fiyatı',
         description: 'Endüstriyel ve fabrika kullanımı için <strong>1 ton (1000 litre) kapasiteli 304 kalite paslanmaz krom zeytinyağı tankı</strong>. <br><br>✅ <strong>304 Kalite Krom:</strong> Maksimum hijyen ve dayanıklılık.<br>✅ <strong>Posa Tahliye Vanası:</strong> Endüstriyel tahliye sistemi.<br>✅ <strong>Ayaklı / Güçlendirilmiş:</strong> Tonlarca ağırlığa dayanıklı.<br>✅ <strong>Çift Vanalı:</strong> Fabrika ölçeğinde depolama çözümü.',
         capacity: '1000 Litre (1 Ton)',
         capacities: ['1000 Litre', '1 Ton'],
@@ -215,17 +215,17 @@ export const products = [
     {
         id: 'standli-set',
         category: 'standli',
-        name: 'Stantlı Zeytinyağı Tankı Seti',
-        titleTag: 'Stantlı Paslanmaz Krom Zeytinyağı Tankı Seti - 304 Kalite',
-        description: 'Ayaklı ve stantlı yapısıyla <strong>stantlı zeytinyağı tankı seti</strong>. Profesyonel kullanım için 304 kalite paslanmaz krom çelikten imal edilmiştir. Konik taban ve posa tahliye vanası ile tam donanımlıdır.',
-        capacity: 'Çoklu Kapasite',
-        capacities: ['25 Litre', '50 Litre', '100 Litre', '200 Litre'],
-        type: 'Stantlı',
-        material: 'AISI 304 Paslanmaz Krom',
+        name: 'AISI 304 Krom Depo Teşhir ve Stant Paketi',
+        titleTag: 'Zeytin Dükkanları için AISI 304 Krom Depo Teşhir ve Stant Paketi',
+        description: 'Zeytinyağını müşterilerine doğrudan sunan zeytin mağazaları, şarküteriler, yöresel ürün satış noktaları ve doğal ürün dükkanları için tasarlanan <strong>AISI 304 paslanmaz krom teşhir ve stant paketi</strong>. Zeytinyağı ürünlerinizi satış alanında düzenli, hijyenik ve dikkat çekici biçimde sergilemenize yardımcı olan bu profesyonel çözüm; <strong>2 adet 50 litre tank, 1 adet 100 litre tank ve ek saklama alanlı özel teşhir standını</strong> bir arada sunar. Düz tabanlı tanklar stant üzerinde dengeli durur, krom musluklar ise zeytinyağını müşterilerinize pratik şekilde sunmanızı sağlar.<br><br>✅ <strong>İşletmelere Özel Paket:</strong> Zeytinyağı satışı yapan mağazalar, doğal ürün dükkanları ve şarküteriler için ideal teşhir çözümü.<br>✅ <strong>Paket İçeriği:</strong> 2 adet 50 litre tank, 1 adet 100 litre tank ve özel teşhir standı.<br>✅ <strong>AISI 304 Paslanmaz Krom:</strong> Gıda güvenliğine uygun, dayanıklı ve uzun ömürlü malzeme.<br>✅ <strong>Krom Musluklar:</strong> Zeytinyağı alımını ve ürün sunumunu pratik hale getirir.<br>✅ <strong>Hijyenik Teşhir:</strong> Kolay temizlenen yüzeyler sayesinde ürünlerinizi güvenle sergileyin.<br>✅ <strong>Ek Saklama Alanı:</strong> Satış alanında düzen sağlayan, kullanışlı ve profesyonel stant tasarımı.',
+        capacity: '2 x 50 Litre + 1 x 100 Litre',
+        capacities: ['2 x 50 Litre', '1 x 100 Litre'],
+        type: 'Düz Tabanlı Teşhir ve Stant Paketi',
+        material: 'AISI 304 Paslanmaz Krom Çelik',
         diameter: 'Standard',
         bodyHeight: 'Standard',
         standHeight: 'Ayaklı Stant',
-        features: ['Stantlı', 'Konik Taban', 'Posa Tahliye Vanası', '304 Kalite Krom Çelik'],
+        features: ['Düz Tabanlı Tanklar', 'Krom Musluklar', 'Özel Teşhir Standı', 'Ek Saklama Alanı', 'AISI 304 Paslanmaz Krom'],
         images: [
             'images/products/200L/bilgen-paslanmaz.png',
             'images/koniktaban-paslanmaz.png'
@@ -313,7 +313,7 @@ export const products = [
         type: 'Taşıma Kabı',
         material: 'AISI 304 Paslanmaz Krom',
         diameter: '30 cm',
-        bodyHeight: '40 cm',
+        bodyHeight: '50 cm',
         standHeight: '-',
         features: ['Sızdırmaz', 'Sağlam Kapak', 'Kolay Taşıma', '304 Kalite Krom Çelik'],
         images: [
