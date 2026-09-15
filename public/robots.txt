@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://www.bilgenpaslanmaz.com/sitemap.xml
+Sitemap: https://bilgenpaslanmaz.com/sitemap.xml
