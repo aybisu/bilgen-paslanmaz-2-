@@ -40,7 +40,7 @@ const updateProductMetadata = (product) => {
 const injectProductJsonLd = (product) => {
     const script = document.createElement('script');
     script.type = 'application/ld+json';
-    script.textContent = JSON.stringify({
+    const productSchema = {
         '@context': 'https://schema.org',
         '@type': 'Product',
         '@id': new URL(`product-detail.html?id=${product.id}#product`, window.location.href).href,
@@ -59,7 +59,17 @@ const injectProductJsonLd = (product) => {
             name: 'Bilgen Paslanmaz'
         },
         url: new URL(`product-detail.html?id=${product.id}`, window.location.href).href
-    });
+    };
+    if (product.price) {
+        productSchema.offers = {
+            '@type': 'Offer',
+            price: product.price.replace(/\./g, '').replace(/[^0-9]/g, ''),
+            priceCurrency: 'TRY',
+            availability: 'https://schema.org/InStock',
+            url: new URL(`product-detail.html?id=${product.id}`, window.location.href).href
+        };
+    }
+    script.textContent = JSON.stringify(productSchema);
     document.head.appendChild(script);
 
     const breadcrumbScript = document.createElement('script');
@@ -127,6 +137,13 @@ document.addEventListener('DOMContentLoaded', () => {
                     <span class="stock">● Stokta Var</span>
                 </div>
 
+                ${product.price ? `
+                <div class="pd-price" aria-label="Ürün fiyatı ve teslimat bilgisi">
+                    <strong>${product.price}</strong>
+                    <span>${product.priceNote}</span>
+                </div>
+                ` : ''}
+
                 ${product.capacities && product.capacities.length > 1 ? `
                 <div class="capacity-list" style="margin-bottom:20px;">
                     ${product.capacities.map(c => `<em>${c}</em>`).join('')}
@@ -177,7 +194,7 @@ document.addEventListener('DOMContentLoaded', () => {
                 <h4>Teslimat & Garanti</h4>
                 <p><strong>Satış:</strong> Fabrikamızdan veya en yakın bayimizden temin edebilirsiniz.</p>
                 <p><strong>Teslim:</strong> Stoka göre hemen teslim veya sipariş üzerine üretim.</p>
-                <p><strong>Garanti:</strong> 2 yıl üretim garantisi, ömür boyu paslanmazlık garantisi.</p>
+                <p><strong>Garanti:</strong> 2 yıl üretim garantisi, ömür boyu paslanmazlık.</p>
             </div>
         </div>
     `;

@@ -26,9 +26,9 @@ document.addEventListener('DOMContentLoaded', () => {
                     <span class="brand-name">BİLGEN PASLANMAZ</span>
                 </a>
 
-                <div class="menu-toggle" id="mobile-menu" aria-label="Menü">
+                <button class="menu-toggle" id="mobile-menu" type="button" aria-label="Menüyü aç" aria-expanded="false" aria-controls="nav-links">
                     <span></span><span></span><span></span>
-                </div>
+                </button>
 
                 <ul class="nav-links" id="nav-links">
                     <li><a href="index.html">Anasayfa</a></li>
@@ -51,7 +51,7 @@ document.addEventListener('DOMContentLoaded', () => {
                             <img src="images/logo (3).png" alt="Bilgen Paslanmaz">
                             <span class="brand-name">BİLGEN PASLANMAZ</span>
                         </a>
-                        <p>Endüstriyel depolama çözümlerinde 20 yıllık tecrübe. 304 kalite paslanmaz krom zeytinyağı tanklarında Türkiye'nin güvenilir markası.</p>
+                        <p>Endüstriyel depolama çözümlerinde 32 yıllık tecrübe. 304 kalite paslanmaz krom zeytinyağı tanklarında Türkiye'nin güvenilir markası.</p>
                     </div>
                     <div>
                         <h4>Kurumsal</h4>
@@ -119,14 +119,30 @@ document.addEventListener('DOMContentLoaded', () => {
     if (mobileBtn && navLinks) {
         mobileBtn.addEventListener('click', (e) => {
             e.stopPropagation();
-            navLinks.classList.toggle('open');
+            const isOpen = navLinks.classList.toggle('open');
+            mobileBtn.setAttribute('aria-expanded', String(isOpen));
+            mobileBtn.setAttribute('aria-label', isOpen ? 'Menüyü kapat' : 'Menüyü aç');
         });
         navLinks.querySelectorAll('a').forEach(link => {
-            link.addEventListener('click', () => navLinks.classList.remove('open'));
+            link.addEventListener('click', () => {
+                navLinks.classList.remove('open');
+                mobileBtn.setAttribute('aria-expanded', 'false');
+                mobileBtn.setAttribute('aria-label', 'Menüyü aç');
+            });
         });
         document.addEventListener('click', (e) => {
             if (navLinks.classList.contains('open') && !navLinks.contains(e.target) && !mobileBtn.contains(e.target)) {
                 navLinks.classList.remove('open');
+                mobileBtn.setAttribute('aria-expanded', 'false');
+                mobileBtn.setAttribute('aria-label', 'Menüyü aç');
+            }
+        });
+        document.addEventListener('keydown', (e) => {
+            if (e.key === 'Escape' && navLinks.classList.contains('open')) {
+                navLinks.classList.remove('open');
+                mobileBtn.setAttribute('aria-expanded', 'false');
+                mobileBtn.setAttribute('aria-label', 'Menüyü aç');
+                mobileBtn.focus();
             }
         });
     }

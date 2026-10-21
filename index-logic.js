@@ -27,7 +27,9 @@ document.addEventListener('DOMContentLoaded', () => {
                 ${capacityOptions}
                 <div class="card-footer">
                     <span class="btn btn-primary btn-sm">İncele</span>
-                    <span class="price-hint">Fiyat için tıklayın</span>
+                    ${product.price
+                        ? `<span class="product-price"><strong>${product.price}</strong></span>`
+                        : '<span class="price-hint">Fiyat için tıklayın</span>'}
                 </div>
             </div>
         </a>
