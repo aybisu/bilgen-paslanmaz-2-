@@ -567,26 +567,6 @@ p { color: var(--text-muted); margin-bottom: var(--s-4); }
     padding-top: var(--s-3);
     border-top: 1px solid var(--border);
 }
-.price-hint {
-    font-size: 0.78rem;
-    color: var(--text-faint);
-    font-weight: 500;
-}
-.product-price {
-    display: flex;
-    flex-direction: column;
-    align-items: flex-end;
-    line-height: 1.2;
-}
-.product-price strong {
-    color: var(--accent);
-    font-size: 1.05rem;
-}
-.product-price small {
-    color: var(--text-faint);
-    font-size: 0.68rem;
-    text-align: right;
-}
 
 .capacity-list {
     display: flex;
@@ -967,17 +947,6 @@ p { color: var(--text-muted); margin-bottom: var(--s-4); }
     background: var(--surface-alt);
 }
 .pd-badges .stock { background: rgba(31,157,85,0.12); color: var(--success); }
-.pd-price {
-    display: inline-flex;
-    flex-direction: column;
-    gap: 2px;
-    margin-bottom: var(--s-4);
-    padding: 10px 14px;
-    border-left: 3px solid var(--accent);
-    background: var(--surface-alt);
-}
-.pd-price strong { color: var(--accent); font-size: 1.45rem; line-height: 1.1; }
-.pd-price span { color: var(--text-muted); font-size: 0.82rem; font-weight: 600; }
 .pd-desc { margin-bottom: var(--s-5); }
 .pd-highlights {
     display: grid;

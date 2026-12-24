@@ -60,15 +60,6 @@ const injectProductJsonLd = (product) => {
         },
         url: new URL(`product-detail.html?id=${product.id}`, window.location.href).href
     };
-    if (product.price) {
-        productSchema.offers = {
-            '@type': 'Offer',
-            price: product.price.replace(/\./g, '').replace(/[^0-9]/g, ''),
-            priceCurrency: 'TRY',
-            availability: 'https://schema.org/InStock',
-            url: new URL(`product-detail.html?id=${product.id}`, window.location.href).href
-        };
-    }
     script.textContent = JSON.stringify(productSchema);
     document.head.appendChild(script);
 
@@ -136,13 +127,6 @@ document.addEventListener('DOMContentLoaded', () => {
                     <span>${product.type}</span>
                     <span class="stock">● Stokta Var</span>
                 </div>
-
-                ${product.price ? `
-                <div class="pd-price" aria-label="Ürün fiyatı ve teslimat bilgisi">
-                    <strong>${product.price}</strong>
-                    <span>${product.priceNote}</span>
-                </div>
-                ` : ''}
 
                 ${product.capacities && product.capacities.length > 1 ? `
                 <div class="capacity-list" style="margin-bottom:20px;">
